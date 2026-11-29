@@ -2152,6 +2152,20 @@
       ],
       "mvp_jugador": "IMORALES",
       "mvp_nombre": ""
+    },
+    {
+      "id": "var4920262_20",
+      "fecha": "2026-11-29",
+      "hora": "12:00",
+      "local": "OSV40",
+      "visita": "MADERASV40",
+      "sede_id": "gimnasio",
+      "temporada": "2026-2",
+      "fase": "regular",
+      "vuelta": 1,
+      "estatus": "programado",
+      "forfeit": "ninguno",
+      "destacado": "false"
     }
   ]
 }
