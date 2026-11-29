@@ -2166,6 +2166,20 @@
       "estatus": "programado",
       "forfeit": "ninguno",
       "destacado": "false"
+    },
+    {
+      "id": "var4920262_21",
+      "fecha": "2026-11-29",
+      "hora": "13:00",
+      "local": "CARITAS",
+      "visita": "FEDE49",
+      "sede_id": "gimnasio",
+      "temporada": "2026-2",
+      "fase": "regular",
+      "vuelta": 1,
+      "estatus": "programado",
+      "forfeit": "ninguno",
+      "destacado": "false"
     }
   ]
 }
