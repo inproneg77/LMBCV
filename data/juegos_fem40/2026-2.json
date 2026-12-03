@@ -2889,6 +2889,20 @@
       "estatus": "programado",
       "forfeit": "ninguno",
       "destacado": "false"
+    },
+    {
+      "id": "fem4020262_24",
+      "fecha": "2026-12-05",
+      "hora": "17:00",
+      "local": "MAESTRASF40",
+      "visita": "TEALONGF40",
+      "sede_id": "duela",
+      "temporada": "2026-2",
+      "fase": "regular",
+      "vuelta": 4,
+      "estatus": "programado",
+      "forfeit": "ninguno",
+      "destacado": "false"
     }
   ],
   "papelera": [
