@@ -3960,6 +3960,18 @@
           "temporada": "2026-2"
         }
       ]
+    },
+    {
+      "id": "ABUSTAMANT",
+      "nombre": "ANTONIO BUSTAMANTE",
+      "numero": "15",
+      "membresias": [
+        {
+          "categoria_id": "var40",
+          "equipo_id": "ALTOV40",
+          "temporada": "2026-2"
+        }
+      ]
     }
   ]
 }
