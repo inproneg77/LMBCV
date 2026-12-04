@@ -8582,7 +8582,7 @@
       "destacado": "false",
       "marcador_local": 29,
       "marcador_visita": 35,
-      "estadisticas_completas": false,
+      "estadisticas_completas": true,
       "estadisticas_local": [
         {
           "jugador": "MEMOSAL",
@@ -8676,9 +8676,16 @@
           "puntos": 0,
           "triples": 0,
           "faltas": 3
+        },
+        {
+          "jugador": "ABUSTAMANT",
+          "asistio": "true",
+          "puntos": 11,
+          "triples": 2,
+          "faltas": 3
         }
       ],
-      "mvp_jugador": "",
+      "mvp_jugador": "ABUSTAMANT",
       "mvp_nombre": ""
     },
     {
