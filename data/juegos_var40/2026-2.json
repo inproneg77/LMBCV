@@ -8703,20 +8703,6 @@
       "destacado": "false"
     },
     {
-      "id": "var4020262_76",
-      "fecha": "2026-12-05",
-      "hora": "17:00",
-      "local": "NARANJOV40",
-      "visita": "SMV40",
-      "sede_id": "gimnasio",
-      "temporada": "2026-2",
-      "fase": "regular",
-      "vuelta": 1,
-      "estatus": "programado",
-      "forfeit": "ninguno",
-      "destacado": "true"
-    },
-    {
       "id": "var4020262_77",
       "fecha": "2026-12-05",
       "hora": "18:00",
@@ -8729,6 +8715,25 @@
       "estatus": "programado",
       "forfeit": "ninguno",
       "destacado": "false"
+    }
+  ],
+  "papelera": [
+    {
+      "juego": {
+        "id": "var4020262_76",
+        "fecha": "2026-12-05",
+        "hora": "17:00",
+        "local": "NARANJOV40",
+        "visita": "SMV40",
+        "sede_id": "gimnasio",
+        "temporada": "2026-2",
+        "fase": "regular",
+        "vuelta": 1,
+        "estatus": "programado",
+        "forfeit": "ninguno",
+        "destacado": "true"
+      },
+      "eliminado": "2026-12-05T10:26:37.915Z"
     }
   ]
 }
