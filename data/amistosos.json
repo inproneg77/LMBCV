@@ -34,6 +34,12 @@
       "nombre": "VIKINGOS",
       "logo": "img/equipos/35.png",
       "origen_liga_id": "VIKINGOSV40"
+    },
+    {
+      "id": "am-e-10a20da03973df5c5094d45c12ba9285",
+      "nombre": "BURROS SONORA",
+      "logo": "img/equipos/40.png",
+      "origen_liga_id": "BURROSV40"
     }
   ],
   "jugadores": [
@@ -670,6 +676,111 @@
       "numero": "",
       "equipo_id": "am-e-baa5245855cc86e17d3e869cdd1dd748",
       "origen_liga_id": "AESPINOZA"
+    },
+    {
+      "id": "am-p-80bccdd2a55bcef97a5593e6a36b6f42",
+      "nombre": "MIGUEL PEÑUELAS",
+      "numero": "12",
+      "equipo_id": "am-e-10a20da03973df5c5094d45c12ba9285",
+      "origen_liga_id": "MPENUE"
+    },
+    {
+      "id": "am-p-ef44afff12491ac0ebf233fda78fc8bc",
+      "nombre": "JESUS DIAZ",
+      "numero": "13",
+      "equipo_id": "am-e-10a20da03973df5c5094d45c12ba9285",
+      "origen_liga_id": "JDIAZ"
+    },
+    {
+      "id": "am-p-98e0bf9e67bce8bbb712e590b21a2dda",
+      "nombre": "LEONARDO PEÑUELAS",
+      "numero": "10",
+      "equipo_id": "am-e-10a20da03973df5c5094d45c12ba9285",
+      "origen_liga_id": "LPENUE"
+    },
+    {
+      "id": "am-p-1bdb7651405c78570a21e59495bba0e2",
+      "nombre": "SALVADOR PRECIADO",
+      "numero": "11",
+      "equipo_id": "am-e-10a20da03973df5c5094d45c12ba9285",
+      "origen_liga_id": "SCHAVA"
+    },
+    {
+      "id": "am-p-e6fca55a84b52d842d04877d7b721327",
+      "nombre": "LUIS OZUNA",
+      "numero": "21",
+      "equipo_id": "am-e-10a20da03973df5c5094d45c12ba9285",
+      "origen_liga_id": "CABALLOOZ"
+    },
+    {
+      "id": "am-p-33462c1c728439813cf47976801126b4",
+      "nombre": "CESAR NUÑEZ",
+      "numero": "31",
+      "equipo_id": "am-e-10a20da03973df5c5094d45c12ba9285",
+      "origen_liga_id": "CNUN"
+    },
+    {
+      "id": "am-p-a6692072cf5ad8e3d61ebe6a2ba296da",
+      "nombre": "ABRAHAM PEÑUELAS",
+      "numero": "15",
+      "equipo_id": "am-e-10a20da03973df5c5094d45c12ba9285",
+      "origen_liga_id": "APENUE"
+    },
+    {
+      "id": "am-p-6da7cb92bb19c3ee7b81b63b864f3583",
+      "nombre": "JOSE LUIS LEON MONTIJO",
+      "numero": "",
+      "equipo_id": "am-e-10a20da03973df5c5094d45c12ba9285",
+      "origen_liga_id": "COCHOMON"
+    },
+    {
+      "id": "am-p-1f8711969b1fe819329d82a6b828f08f",
+      "nombre": "JOSE GRACIANO",
+      "numero": "",
+      "equipo_id": "am-e-10a20da03973df5c5094d45c12ba9285",
+      "origen_liga_id": "PIRATAGRA"
+    },
+    {
+      "id": "am-p-7481277963063a0f96ad14e67e302029",
+      "nombre": "LUIS ANTONIO ALONSO",
+      "numero": "",
+      "equipo_id": "am-e-10a20da03973df5c5094d45c12ba9285",
+      "origen_liga_id": "PROFEALON"
+    },
+    {
+      "id": "am-p-13b856f3e57ba4499a2ac1e352ab712a",
+      "nombre": "MANUEL LIZARRAGA",
+      "numero": "",
+      "equipo_id": "am-e-10a20da03973df5c5094d45c12ba9285",
+      "origen_liga_id": "MANOLOLIZ"
+    },
+    {
+      "id": "am-p-2410fd3be1f69fbb6cf1881f401bda49",
+      "nombre": "EMMANUEL AGUIRRE VALENCIA",
+      "numero": "",
+      "equipo_id": "am-e-10a20da03973df5c5094d45c12ba9285",
+      "origen_liga_id": "EMMAAGUIRR"
+    },
+    {
+      "id": "am-p-75a6a7011f57e53471807ed585e32751",
+      "nombre": "JESUS ESPINOZA",
+      "numero": "",
+      "equipo_id": "am-e-10a20da03973df5c5094d45c12ba9285",
+      "origen_liga_id": "Manchas"
+    },
+    {
+      "id": "am-p-bcf627c84cb31805913ad33af95f4a18",
+      "nombre": "MANUEL RUIZ",
+      "numero": "",
+      "equipo_id": "am-e-10a20da03973df5c5094d45c12ba9285",
+      "origen_liga_id": "NEGRORUIZ"
+    },
+    {
+      "id": "am-p-ea485e6db2714e9994ba47100a9a4436",
+      "nombre": "DIRVING AGUIRRE",
+      "numero": "23",
+      "equipo_id": "am-e-10a20da03973df5c5094d45c12ba9285",
+      "origen_liga_id": "DIRVING"
     }
   ],
   "juegos": [
@@ -1290,6 +1401,56 @@
         "am-p-a91782d5857b90deb117de43af216184",
         "am-p-67256dbd4aa67c68a6836d8eb3f8c4e1",
         "am-p-e3f6c5ccba22228c98180d412d63e8c2"
+      ],
+      "estadisticas_visita": [],
+      "mvp_jugador": "",
+      "mvp_nombre": ""
+    },
+    {
+      "id": "am-j-3572684e9ab10a04139ad0f5d31fadcb",
+      "categoria_id": "var40",
+      "temporada": "2026-2",
+      "fase": "amistoso",
+      "fecha": "2026-12-05",
+      "hora": "17:00",
+      "estatus": "programado",
+      "forfeit": "ninguno",
+      "local": "am-e-df7ea6d74be3db77aade96559ac830d0",
+      "visita": "am-e-10a20da03973df5c5094d45c12ba9285",
+      "marcador_local": 0,
+      "marcador_visita": 0,
+      "sede_id": "gimnasio",
+      "convocados_local": [
+        "am-p-08650dd35743aeef3ec90bda763d70c9",
+        "am-p-a8c6a7835e79ae1269df84e800b05f3e",
+        "am-p-843196128e4d560cf4e4d6d1ba188471",
+        "am-p-f20c23bf5cae5324346677d0788d23a9",
+        "am-p-92e81bd46fce1a4761e64edbf5210490",
+        "am-p-e8e787ca08b20f3b1d81279876c32934",
+        "am-p-f8d1725204af2c921ecea407ce009ad5",
+        "am-p-2c7450f555020448d52ce06cec079d23",
+        "am-p-3497f559a76fef7ae8d87529f1cf7363",
+        "am-p-c991fe3dccadeaa619c619f937e6db67",
+        "am-p-11bb40d971f4b36fff0a0faa62fc04b4",
+        "am-p-37b10b8cb4f2b6b3c9241f7990cb1912"
+      ],
+      "estadisticas_local": [],
+      "convocados_visita": [
+        "am-p-80bccdd2a55bcef97a5593e6a36b6f42",
+        "am-p-ef44afff12491ac0ebf233fda78fc8bc",
+        "am-p-98e0bf9e67bce8bbb712e590b21a2dda",
+        "am-p-1bdb7651405c78570a21e59495bba0e2",
+        "am-p-e6fca55a84b52d842d04877d7b721327",
+        "am-p-33462c1c728439813cf47976801126b4",
+        "am-p-a6692072cf5ad8e3d61ebe6a2ba296da",
+        "am-p-6da7cb92bb19c3ee7b81b63b864f3583",
+        "am-p-1f8711969b1fe819329d82a6b828f08f",
+        "am-p-7481277963063a0f96ad14e67e302029",
+        "am-p-13b856f3e57ba4499a2ac1e352ab712a",
+        "am-p-2410fd3be1f69fbb6cf1881f401bda49",
+        "am-p-75a6a7011f57e53471807ed585e32751",
+        "am-p-bcf627c84cb31805913ad33af95f4a18",
+        "am-p-ea485e6db2714e9994ba47100a9a4436"
       ],
       "estadisticas_visita": [],
       "mvp_jugador": "",
