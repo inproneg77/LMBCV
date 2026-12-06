@@ -2194,6 +2194,20 @@
       "estadisticas_visita": [],
       "mvp_jugador": "",
       "mvp_nombre": ""
+    },
+    {
+      "id": "var4920262_22",
+      "fecha": "2026-12-06",
+      "hora": "11:00",
+      "local": "VIKINGOSV40",
+      "visita": "MADERASV40",
+      "sede_id": "gimnasio",
+      "temporada": "2026-2",
+      "fase": "regular",
+      "vuelta": 2,
+      "estatus": "programado",
+      "forfeit": "ninguno",
+      "destacado": "false"
     }
   ]
 }
