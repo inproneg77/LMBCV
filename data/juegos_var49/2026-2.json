@@ -2208,6 +2208,20 @@
       "estatus": "programado",
       "forfeit": "ninguno",
       "destacado": "false"
+    },
+    {
+      "id": "var4920262_23",
+      "fecha": "2026-12-06",
+      "hora": "12:00",
+      "local": "SMV40",
+      "visita": "FEDE49",
+      "sede_id": "gimnasio",
+      "temporada": "2026-2",
+      "fase": "regular",
+      "vuelta": 2,
+      "estatus": "programado",
+      "forfeit": "ninguno",
+      "destacado": "false"
     }
   ]
 }
