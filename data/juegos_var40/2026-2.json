@@ -8698,9 +8698,95 @@
       "temporada": "2026-2",
       "fase": "regular",
       "vuelta": 1,
-      "estatus": "programado",
+      "estatus": "jugado",
       "forfeit": "ninguno",
-      "destacado": "false"
+      "destacado": "false",
+      "marcador_local": 67,
+      "marcador_visita": 48,
+      "estadisticas_completas": true,
+      "estadisticas_local": [
+        {
+          "jugador": "CHOCOLEM",
+          "asistio": "true",
+          "puntos": 30,
+          "triples": 1,
+          "faltas": 4
+        },
+        {
+          "jugador": "FAVELATOLON",
+          "asistio": "true",
+          "puntos": 0,
+          "triples": 0,
+          "faltas": 2
+        },
+        {
+          "jugador": "CHARROD",
+          "asistio": "true",
+          "puntos": 13,
+          "triples": 0,
+          "faltas": 2
+        },
+        {
+          "jugador": "TITOMEN",
+          "asistio": "true",
+          "puntos": 5,
+          "triples": 1,
+          "faltas": 0
+        },
+        {
+          "jugador": "ANGELFIE",
+          "asistio": "true",
+          "puntos": 18,
+          "triples": 0,
+          "faltas": 0
+        },
+        {
+          "jugador": "RULOBON",
+          "asistio": "true",
+          "puntos": 1,
+          "triples": 0,
+          "faltas": 1
+        }
+      ],
+      "estadisticas_visita": [
+        {
+          "jugador": "RGARCIA",
+          "asistio": "true",
+          "puntos": 0,
+          "triples": 0,
+          "faltas": 3
+        },
+        {
+          "jugador": "JSAGARTE2",
+          "asistio": "true",
+          "puntos": 2,
+          "triples": 0,
+          "faltas": 1
+        },
+        {
+          "jugador": "JLOPEZ2",
+          "asistio": "true",
+          "puntos": 17,
+          "triples": 3,
+          "faltas": 1
+        },
+        {
+          "jugador": "RBURRUEL2",
+          "asistio": "true",
+          "puntos": 14,
+          "triples": 0,
+          "faltas": 3
+        },
+        {
+          "jugador": "RCASTRO",
+          "asistio": "true",
+          "puntos": 15,
+          "triples": 1,
+          "faltas": 4
+        }
+      ],
+      "mvp_jugador": "CHOCOLEM",
+      "mvp_nombre": ""
     },
     {
       "id": "var4020262_77",
