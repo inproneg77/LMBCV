@@ -3506,14 +3506,14 @@
         {
           "jugador": "JK77",
           "asistio": "true",
-          "puntos": 14,
+          "puntos": 16,
           "triples": 0,
           "faltas": 2
         },
         {
           "jugador": "JAVVALD",
           "asistio": "true",
-          "puntos": 18,
+          "puntos": 16,
           "triples": 2,
           "faltas": 1
         },
@@ -3575,7 +3575,8 @@
         }
       ],
       "mvp_jugador": "JAVVALD",
-      "mvp_nombre": "18 puntos, 2 triples"
+      "mvp_nombre": "16 puntos, 2 triples",
+      "estadisticas_completas": true
     },
     {
       "id": "var4020262_30",
