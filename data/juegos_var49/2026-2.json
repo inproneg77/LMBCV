@@ -2324,7 +2324,7 @@
       "destacado": "false",
       "marcador_local": 60,
       "marcador_visita": 47,
-      "estadisticas_completas": false,
+      "estadisticas_completas": true,
       "estadisticas_local": [
         {
           "jugador": "GPALA",
@@ -2346,6 +2346,13 @@
           "puntos": 23,
           "triples": 2,
           "faltas": 2
+        },
+        {
+          "jugador": "JCVILL",
+          "asistio": "true",
+          "puntos": 23,
+          "triples": 0,
+          "faltas": 1
         },
         {
           "jugador": "JOSERABAGO",
@@ -2413,7 +2420,7 @@
           "faltas": 0
         }
       ],
-      "mvp_jugador": "",
+      "mvp_jugador": "JCVILL",
       "mvp_nombre": ""
     },
     {
