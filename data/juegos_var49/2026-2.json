@@ -2319,9 +2319,102 @@
       "temporada": "2026-2",
       "fase": "regular",
       "vuelta": 2,
-      "estatus": "programado",
+      "estatus": "jugado",
       "forfeit": "ninguno",
-      "destacado": "false"
+      "destacado": "false",
+      "marcador_local": 60,
+      "marcador_visita": 47,
+      "estadisticas_completas": false,
+      "estadisticas_local": [
+        {
+          "jugador": "GPALA",
+          "asistio": "true",
+          "puntos": 11,
+          "triples": 1,
+          "faltas": 1
+        },
+        {
+          "jugador": "DMAZ",
+          "asistio": "true",
+          "puntos": 0,
+          "triples": 0,
+          "faltas": 0
+        },
+        {
+          "jugador": "MEMOSAL",
+          "asistio": "true",
+          "puntos": 23,
+          "triples": 2,
+          "faltas": 2
+        },
+        {
+          "jugador": "JOSERABAGO",
+          "asistio": "true",
+          "puntos": 0,
+          "triples": 0,
+          "faltas": 1
+        },
+        {
+          "jugador": "FENCINAS",
+          "asistio": "true",
+          "puntos": 3,
+          "triples": 0,
+          "faltas": 2
+        }
+      ],
+      "estadisticas_visita": [
+        {
+          "jugador": "PEMEND",
+          "asistio": "true",
+          "puntos": 6,
+          "triples": 2,
+          "faltas": 2
+        },
+        {
+          "jugador": "RMONTES",
+          "asistio": "true",
+          "puntos": 0,
+          "triples": 0,
+          "faltas": 4
+        },
+        {
+          "jugador": "FERMINZAVALA",
+          "asistio": "true",
+          "puntos": 17,
+          "triples": 0,
+          "faltas": 0
+        },
+        {
+          "jugador": "LUISBAUTISTA",
+          "asistio": "true",
+          "puntos": 5,
+          "triples": 0,
+          "faltas": 2
+        },
+        {
+          "jugador": "MIKICASTRO",
+          "asistio": "true",
+          "puntos": 13,
+          "triples": 1,
+          "faltas": 3
+        },
+        {
+          "jugador": "GARCES",
+          "asistio": "true",
+          "puntos": 4,
+          "triples": 0,
+          "faltas": 4
+        },
+        {
+          "jugador": "LCASTLLO",
+          "asistio": "true",
+          "puntos": 2,
+          "triples": 0,
+          "faltas": 0
+        }
+      ],
+      "mvp_jugador": "",
+      "mvp_nombre": ""
     },
     {
       "id": "var4920262_25",
